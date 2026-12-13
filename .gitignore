@@ -1,0 +1,12 @@
+# Nuxt build & dev outputs
+.nuxt
+.output
+dist
+node_modules
+
+# Environment & logs
+.env
+*.log
+
+# PHP contact submissions log (local testing)
+api/submissions.json
