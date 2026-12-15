@@ -1,4 +1,4 @@
-// Centralized portfolio content so personal details, skills, and projects
+// Centralized portfolio content so personal details, skills, and certificates
 // can be updated in one place without touching component markup.
 
 export interface SkillGroup {
@@ -6,15 +6,12 @@ export interface SkillGroup {
   items: string[]
 }
 
-export interface ProjectItem {
+export interface CertificateItem {
   id: string
   title: string
   description: string
   image: string
   imageAlt: string
-  tags: string[]
-  liveUrl: string
-  repoUrl: string
 }
 
 export const portfolioData = {
@@ -27,7 +24,7 @@ export const portfolioData = {
     photo: '/images/profile1.png',
     photoAlt: 'Portrait illustration of Chepher John Peling',
     email: 'cjpeling@gmail.com',
-    location: 'Butuan City, Philippines',
+    facebook: 'https://www.facebook.com/cj.peling.132095',
     github: 'https://github.com/cjpeling-ui',
     linkedin: 'https://linkedin.com/in/chepher-john-peling-42010337b'
   },
@@ -43,53 +40,48 @@ export const portfolioData = {
   },
 
   skills: [
+        {
+      category: 'Languages',
+      items: ['C', 'Python', 'Java']
+    },
     {
       category: 'Frontend',
-      items: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'Vue 3', 'Nuxt 3']
+      items: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'Vue', 'Nuxt']
     },
     {
       category: 'Backend & Database',
-      items: ['PHP 8', 'RESTful APIs', 'MySQL', 'Form Validation', 'JSON / Fetch']
+      items: ['PHP', 'REST APIs', 'MySQL', 'PostgreSQL']
     },
     {
       category: 'Tools & Workflow',
-      items: ['Git & GitHub', 'VS Code', 'Chrome DevTools', 'Vercel', 'XAMPP']
+      items: ['Git & GitHub', 'VS Code', 'Vercel', 'XAMPP']
     }
   ] satisfies SkillGroup[],
 
-  projects: [
+  certificates: [
     {
-      id: 'student-portal',
-      title: 'University Student Portal',
+      id: 'certificate-1',
+      title: 'Certificate 1',
       description:
-        'A responsive academic dashboard that lets students view schedules, grades, and announcements with clean navigation and accessible typography.',
-      image: '/images/project-1.svg',
-      imageAlt: 'Preview of the University Student Portal interface',
-      tags: ['Nuxt 3', 'CSS Grid', 'Responsive UI'],
-      liveUrl: 'https://github.com/username/student-portal',
-      repoUrl: 'https://github.com/username/student-portal'
+        'Professional certificate awarded for completing a learning program.',
+      image: '/images/cert1.jpg',
+      imageAlt: 'Certificate 1'
     },
     {
-      id: 'php-inventory-api',
-      title: 'PHP Inventory REST API',
+      id: 'certificate-2',
+      title: 'Certificate 2',
       description:
-        'A lightweight PHP 8 and MySQL backend service providing CRUD endpoints, input sanitization, and JSON responses for small retail inventory tracking.',
-      image: '/images/project-2.svg',
-      imageAlt: 'Preview of the PHP Inventory REST API endpoints',
-      tags: ['PHP 8', 'MySQL', 'REST API'],
-      liveUrl: 'https://github.com/username/php-inventory-api',
-      repoUrl: 'https://github.com/username/php-inventory-api'
+        'Professional certificate awarded for completing a learning program.',
+      image: '/images/cert2.jpg',
+      imageAlt: 'Certificate 2'
     },
     {
-      id: 'minimal-task-tracker',
-      title: 'Minimalist Task Tracker',
+      id: 'certificate-3',
+      title: 'Certificate 3',
       description:
-        'A distraction-free task manager featuring light and dark themes, keyboard shortcuts, and local persistence for daily study planning.',
-      image: '/images/project-3.svg',
-      imageAlt: 'Preview of the Minimalist Task Tracker application',
-      tags: ['Vue 3', 'TypeScript', 'Dark Mode'],
-      liveUrl: 'https://github.com/username/minimal-task-tracker',
-      repoUrl: 'https://github.com/username/minimal-task-tracker'
+        'Professional certificate awarded for completing a learning program.',
+      image: '/images/cert3.jpg',
+      imageAlt: 'Certificate 3'
     }
-  ] satisfies ProjectItem[]
+  ] satisfies CertificateItem[]
 }
