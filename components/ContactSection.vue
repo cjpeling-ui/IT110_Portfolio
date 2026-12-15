@@ -56,31 +56,9 @@ const profile = computed(() => portfolio.value.profile)
           </div>
         </div>
 
-        <div class="info-card direct-card">
-          <h3 class="info-title">Let's Connect</h3>
-          <p class="direct-copy">
-            I'm currently open to OJT / internship opportunities and collaborative
-            web development projects. Click below to start an email directly.
-          </p>
-          <div class="direct-actions">
-            <a
-              :href="`mailto:${profile.email}?subject=Portfolio%20Inquiry`"
-              class="btn btn-primary"
-            >
-              Email {{ profile.name }}
-            </a>
-            <a
-              :href="profile.github"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline"
-            >
-              GitHub Profile
-            </a>
+
           </div>
         </div>
-      </div>
-    </div>
   </section>
 </template>
 
@@ -101,6 +79,7 @@ const profile = computed(() => portfolio.value.profile)
 .info-title {
   font-size: 1.0625rem;
   margin-bottom: 1.25rem;
+  
 }
 
 .info-list {

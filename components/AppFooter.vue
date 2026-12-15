@@ -8,7 +8,7 @@ const currentYear = new Date().getFullYear()
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-copy">
-        &copy; {{ currentYear }} {{ profile.name }}. Built with Nuxt 3 &amp; PHP.
+        &copy; {{ currentYear }} {{ profile.name }}.
       </p>
 
       <div class="footer-links">
