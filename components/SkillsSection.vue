@@ -10,8 +10,7 @@ const skills = computed(() => portfolio.value.skills)
         <span class="section-eyebrow">Skills</span>
         <h2 class="section-title">Technical Stack</h2>
         <p class="section-subtitle">
-          Core languages, frameworks, and tools I use to build responsive,
-          full-stack web applications.
+          Core languages, frameworks, and tools I use.
         </p>
       </div>
 

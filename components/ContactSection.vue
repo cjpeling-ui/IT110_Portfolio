@@ -8,17 +8,15 @@ const profile = computed(() => portfolio.value.profile)
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Contact</span>
-        <h2 class="section-title">Get in Touch</h2>
+        <h2 class="section-title">Direct Details</h2>
         <p class="section-subtitle">
-          Have an OJT opportunity, project inquiry, or question? Reach out
-          directly by email or connect through my profiles below.
+          Reach out directly by email or connect through my profiles below.
         </p>
       </div>
 
       <div class="contact-grid">
         <div class="contact-info">
           <div class="info-card">
-            <h3 class="info-title">Direct Details</h3>
             <ul class="info-list">
               <li>
                 <span class="info-label">Email</span>
@@ -27,8 +25,15 @@ const profile = computed(() => portfolio.value.profile)
                 </a>
               </li>
               <li>
-                <span class="info-label">Location</span>
-                <span>{{ profile.location }}</span>
+                <span class="info-label">Facebook</span>
+                <a
+                  :href="profile.facebook"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="info-link"
+                >
+                  {{ profile.facebook }}
+                </a>
               </li>
               <li>
                 <span class="info-label">GitHub</span>
@@ -76,11 +81,6 @@ const profile = computed(() => portfolio.value.profile)
   border-radius: var(--radius-lg);
 }
 
-.info-title {
-  font-size: 1.0625rem;
-  margin-bottom: 1.25rem;
-  
-}
 
 .info-list {
   list-style: none;

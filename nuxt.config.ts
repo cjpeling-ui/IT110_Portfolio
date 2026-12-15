@@ -6,22 +6,10 @@ export default defineNuxtConfig({
   // Global stylesheet with design system tokens and responsive rules
   css: ['~/assets/css/main.css'],
 
-  // Runtime configuration for the dynamic PHP portfolio endpoint
+  // Set this to a PHP API URL when the API server is available.
   runtimeConfig: {
     public: {
-      portfolioApiUrl: '/api/portfolio.php'
-    }
-  },
-
-  // Proxy /api/*.php requests to the local PHP built-in server during `nuxt dev`
-  vite: {
-    server: {
-      proxy: {
-        '/api': {
-          target: 'http://127.0.0.1:8000',
-          changeOrigin: true
-        }
-      }
+      portfolioApiUrl: ''
     }
   },
 
