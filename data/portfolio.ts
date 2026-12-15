@@ -20,11 +20,11 @@ export interface ProjectItem {
 export const portfolioData = {
   profile: {
     name: 'Chepher John Peling',
-    brand: 'CJ.',
+    brand: 'Chepher John Peling.',
     role: 'BSIT Student & Full-Stack Web Developer',
     tagline:
       'I build clean, accessible web applications with Nuxt, Vue, and PHP — focusing on minimalist design and backend architecture.',
-    photo: '/images/profile.svg',
+    photo: '/images/profile1.png',
     photoAlt: 'Portrait illustration of Chepher John Peling',
     email: 'cjpeling@gmail.com',
     location: 'Butuan City, Philippines',
