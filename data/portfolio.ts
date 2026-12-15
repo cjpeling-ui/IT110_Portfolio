@@ -20,7 +20,7 @@ export const portfolioData = {
     brand: 'Chepher John Peling.',
     role: 'BSIT Student & Full-Stack Web Developer',
     tagline:
-      'I build clean, accessible web applications with Nuxt, Vue, and PHP — focusing on minimalist design and backend architecture.',
+      'I build clean, accessible web applications focusing on minimalist design.',
     photo: '/images/profile1.png',
     photoAlt: 'Portrait illustration of Chepher John Peling',
     email: 'cjpeling@gmail.com',
@@ -31,10 +31,10 @@ export const portfolioData = {
 
   about: {
     summary:
-      'I am an Information Technology student at Caraga State University passionate about crafting fast, maintainable web applications. I enjoy bridging clean frontend interfaces with structured PHP backends.',
+      'I am an Information Technology student at Caraga State University passionate about crafting fast, maintainable web applications.',
     highlights: [
       { label: 'Education', value: 'BS Information Technology, Caraga State University' },
-      { label: 'Focus', value: 'Minimalist UI, Responsive Web Design, & PHP Backends' },
+      { label: 'Focus', value: 'Minimalist UI & Responsive Web Design' },
       { label: 'Availability', value: 'Open for OJT / Internship' }
     ]
   },

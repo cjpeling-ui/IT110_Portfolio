@@ -27,7 +27,7 @@ const profile = computed(() => portfolio.value.profile)
         </p>
 
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#certificates" class="btn btn-primary">View Certificates</a>
           <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
       </div>
