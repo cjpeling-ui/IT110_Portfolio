@@ -20,7 +20,7 @@ const profile = computed(() => portfolio.value.profile)
       <div class="hero-content">
         <span class="section-eyebrow">{{ profile.role }}</span>
         <h1 class="hero-title">
-          Hello, I'm <span class="hero-name">{{ profile.name }}</span>.
+          <span class="hero-name">{{ profile.name }}</span>.
         </h1>
         <p class="hero-tagline">
           {{ profile.tagline }}
@@ -57,7 +57,7 @@ const profile = computed(() => portfolio.value.profile)
   width: 220px;
   height: 220px;
   object-fit: cover;
-  border-radius: var(--radius-lg);
+  border-radius: 50%;
   border: 1px solid var(--border-color);
   box-shadow: var(--shadow-md);
 }
