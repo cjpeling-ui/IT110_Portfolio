@@ -1,44 +1,87 @@
-# IT110 Developer E-Portfolio (Nuxt 3 + PHP)
+# IT110 Developer E-Portfolio
 
-A minimalist, responsive, and accessible personal portfolio built with **Nuxt 3** and a **PHP 8** dynamic content backend, aligned with the Caraga State University IT110 Web Systems and Technologies documentation template.
+A minimalist, responsive developer portfolio built with **Nuxt 3**, **Vue 3**, and **TypeScript**.
 
 ## Features
 
-- **Minimalist & Responsive**: Adapts cleanly from `360px` mobile screens to `1920px` desktops with zero horizontal scrolling.
-- **Light & Dark Mode**: Accessible contrast (`>= 4.5:1`) with `localStorage` persistence and system preference detection.
-- **Sections Included**: Home (Hero), About, Skills, Projects Gallery, Contact, and Footer.
-- **PHP 8 Dynamic Content API**: `api/portfolio.php` serves profile, about, skills, and projects from `api/data/portfolio.json`, with server-side project filtering by technology tag (`?tag=`) and search query (`?q=`).
-- **Easy to Customize**: Update your name, bio, skills, projects, and links in `api/data/portfolio.json` (and `data/portfolio.ts` for offline fallback).
+- Responsive layout for mobile, tablet, and desktop screens
+- Light and dark themes with saved user preference
+- Fixed navigation with smooth scrolling
+- Circular profile image
+- About, skills, certificates, and contact sections
+- Responsive certificate gallery using local image assets
+- Portfolio content sourced from local TypeScript data
+- Optional PHP API support for dynamic portfolio data
+
+## Sections
+
+- **Home** - Introduction, profile image, and navigation actions
+- **About** - Education, focus, and availability
+- **Skills** - Languages, frontend, backend, and tools
+- **Certificates** - Three certificate cards with responsive layouts
+- **Contact** - Email, Facebook, GitHub, and LinkedIn
 
 ## Project Structure
 
 ```text
 portfoliofinalproj/
 ├── api/
-│   ├── data/portfolio.json       # Dynamic portfolio data store
-│   └── portfolio.php             # PHP 8 dynamic portfolio API endpoint
-├── assets/css/main.css           # Design system variables & responsive styles
-├── components/                   # Modular Vue/Nuxt components
-├── composables/useTheme.ts       # Light/Dark mode state & persistence
-├── data/portfolio.ts             # Centralized portfolio content
-├── docs/Technical_Documentation.md # IT110 documentation template draft
-├── public/images/                # Profile & project SVG illustrations
-├── app.vue                       # Main page layout
-└── nuxt.config.ts                # Nuxt 3 config & PHP dev proxy
+│   ├── data/portfolio.json
+│   └── portfolio.php
+├── assets/css/main.css
+├── components/
+├── composables/
+├── data/portfolio.ts
+├── public/images/
+├── app.vue
+├── nuxt.config.ts
+└── package.json
 ```
 
-## Running Locally
+## Local Setup
 
-### 1. Start the PHP backend server
-Using XAMPP PHP (or any PHP 8+ CLI):
-```powershell
-C:\xampp\php\php.exe -S 127.0.0.1:8000
-```
+Install dependencies:
 
-### 2. Install dependencies and start Nuxt
 ```powershell
 npm install
+```
+
+Start the development server:
+
+```powershell
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser. Portfolio data and project filtering requests will be proxied to `http://127.0.0.1:8000/api/portfolio.php`.
+Open `http://localhost:3000`.
+
+## Production Build
+
+```powershell
+npm run build
+```
+
+Preview the production build:
+
+```powershell
+npm run preview
+```
+
+## Content Updates
+
+Update the main portfolio content in [data/portfolio.ts](data/portfolio.ts).
+
+Certificate images are stored in [public/images](public/images):
+
+- `cert1.jpg`
+- `cert2.jpg`
+- `cert3.jpg`
+
+The optional PHP endpoint is available at [api/portfolio.php](api/portfolio.php) and reads from [api/data/portfolio.json](api/data/portfolio.json). The application uses local data by default, so PHP is not required to run the portfolio.
+
+## Technologies
+
+- Nuxt 3
+- Vue 3
+- TypeScript
+- CSS
+- PHP API option
