@@ -1,3 +1,5 @@
+import { resolve } from 'node:path'
+
 // Nuxt 3 configuration
 export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
@@ -13,10 +15,18 @@ export default defineNuxtConfig({
     }
   },
 
+  vite: {
+    resolve: {
+      alias: {
+        '#app-manifest': resolve('.nuxt/manifest/meta/dev.json')
+      }
+    }
+  },
+
   app: {
     head: {
       htmlAttrs: { lang: 'en' },
-      title: 'Portfolio | Web Developer',
+      title: 'Chepher John Peling | Portfolio',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },

@@ -6,8 +6,8 @@ const isMenuOpen = ref(false)
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Certificates', href: '#certificates' },
+  { label: 'Skills & Certificates', href: '#skills-certificates' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' }
 ]
 

@@ -15,7 +15,7 @@ onMounted(() => {
       <HeroSection />
       <AboutSection />
       <SkillsSection />
-      <CertificatesSection />
+      <ProjectsSection />
       <ContactSection />
     </main>
     <AppFooter />

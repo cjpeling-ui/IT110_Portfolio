@@ -14,6 +14,16 @@ export interface CertificateItem {
   imageAlt: string
 }
 
+export interface ProjectItem {
+  id: string
+  title: string
+  description: string
+  technologies: string[]
+  preview: string
+  previewAlt: string
+  liveUrl: string
+}
+
 export const portfolioData = {
   profile: {
     name: 'Chepher John Peling',
@@ -83,5 +93,38 @@ export const portfolioData = {
       image: '/images/cert3.jpg',
       imageAlt: 'Certificate 3'
     }
-  ] satisfies CertificateItem[]
+  ] satisfies CertificateItem[],
+
+  projects: [
+    {
+      id: 'pangisda',
+      title: 'Pangisda',
+      description:
+        'A fishing spot finder and catch log with species guides, conservation information, search filters, charts, and account features.',
+      technologies: ['Nuxt 4', 'Vue 3', 'Pinia', 'Vitest'],
+      preview: '/images/project-1.svg',
+      previewAlt: 'Pangisda project preview',
+      liveUrl: 'https://github.com/cjpeling-ui'
+    },
+    {
+      id: 'campus-bike-rental',
+      title: 'Campus Bike Rental',
+      description:
+        'A mobile and web bike rental system with rentals, payments, bike management, account verification, and live integrations.',
+      technologies: ['Expo', 'React Native', 'Supabase', 'TypeScript'],
+      preview: '/images/project-2.svg',
+      previewAlt: 'Campus Bike Rental project preview',
+      liveUrl: 'https://github.com/cjpeling-ui'
+    },
+    {
+      id: 'portfolio',
+      title: 'IT110 Developer Portfolio',
+      description:
+        'A minimalist responsive portfolio with theme switching, profile details, skills, certificates, and project showcases.',
+      technologies: ['Nuxt 3', 'Vue 3', 'TypeScript', 'PHP'],
+      preview: '/images/project-3.svg',
+      previewAlt: 'IT110 Developer Portfolio preview',
+      liveUrl: 'https://github.com/cjpeling-ui/IT110_Portfolio'
+    }
+  ] satisfies ProjectItem[]
 }

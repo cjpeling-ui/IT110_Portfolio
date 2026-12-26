@@ -8,7 +8,7 @@ A minimalist, responsive developer portfolio built with **Nuxt 3**, **Vue 3**, a
 - Light and dark themes with saved user preference
 - Fixed navigation with smooth scrolling
 - Circular profile image
-- About, skills, certificates, and contact sections
+- About, combined skills/certificates, projects, and contact sections
 - Responsive certificate gallery using local image assets
 - Portfolio content sourced from local TypeScript data
 - Optional PHP API support for dynamic portfolio data
@@ -18,7 +18,8 @@ A minimalist, responsive developer portfolio built with **Nuxt 3**, **Vue 3**, a
 - **Home** - Introduction, profile image, and navigation actions
 - **About** - Education, focus, and availability
 - **Skills** - Languages, frontend, backend, and tools
-- **Certificates** - Three certificate cards with responsive layouts
+- **Skills & Certificates** - Technical stack and three certificate cards
+- **Projects** - Pangisda, Campus Bike Rental, and portfolio project details
 - **Contact** - Email, Facebook, GitHub, and LinkedIn
 
 ## Project Structure
